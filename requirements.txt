@@ -1,0 +1,8 @@
+PyQt6
+PyOpenGL
+PyOpenGL_accelerate
+edge-tts
+apscheduler
+pywin32
+pygame
+numpy
