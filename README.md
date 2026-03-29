@@ -94,3 +94,4 @@ C:\path\to\Dev Robo Assistant\.venv\Scripts\python.exe  C:\path\to\Dev Robo Assi
 - **Tray icon missing**: Windows fallback icon is used; if still blank, verify explorer/tray isn’t hidden.
 
 Happy hacking! 🎧💡
+"# Dev-Robo-Assistant" 
